@@ -188,4 +188,4 @@ Contributions are welcome!
 
 ## License
 
-License TBD — add a `LICENSE` file (for example, MIT) before publishing this repository publicly.
+This project is licensed under the [MIT License](LICENSE).
